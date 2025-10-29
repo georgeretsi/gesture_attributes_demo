@@ -1,0 +1,23 @@
+﻿;;Move Hand Left;Move Hand Right;Move Hand Up;Move Hand Down;Move Two Fingers Left;Move Two Fingers Right;Move Two Fingers Up;Move Two Fingers Down;Click Index Finger;Call Someone;Open Hand;Shaking Hand;Show Index Finger;Show Two Fingers;Show Three Fingers;Push Hand Up;Push Hand Down;Push Hand out;Push Hand In;Rotate Fingers CW;Rotate Fingers CCW;Push Two Fingers Away;Close Hand Two Times;Thumbs Up;Okay Gesture
+1;closed_fist;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0.5;0;0
+2;L_sign;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0.5;0;0;0;0;0;0;0;0;0;0;0;0
+3;hang_loose;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0.25;0
+4;middle_finger;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0.25;0.25;0;0;0;0;0;0;0;0;0;0
+5;ok_sign;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;1
+6;open_hand;0;0;0.1;0.1;0;0;0;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+7;peace_sign;0;0;0.1;0.1;0;0;0.25;0.25;0;0;0;0;0;0.75;0;0;0;0;0;0;0;0;0;0;0
+8;pointing_forefinger;0;0;0.1;0.1;0;0;0;0;0;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0
+9;pointing_two_fingers;0;0;0.1;0.1;0;0;0.25;0.25;0;0;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0
+10;thumb_up;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;1;0
+11;thumb_down;0;0;0.1;0.1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0.5;0
+12;reaching_towards_HMI_with_forefinger;0;0;0;0;0;0;0;0;0.1;0;0;0;0.5;0;0;0;0;0;0.5;0;0;0;0;0;0
+13;reaching_towards_HMI_with_two_fingers;0;0;0;0;0;0;0;0;0.1;0;0;0;0;0.5;0;0;0;0;0.5;0;0;0;0;0;0
+14;reaching_towards_HMI_with_hand;0;0;0;0;0;0;0;0;0.1;0;0.5;0;0;0;0;0;0;0;0.5;0;0;0;0;0;0
+15;rotation_of_the_forefinger_clock_wise;0.1;0.1;0.1;0.1;0;0;0;0;0;0;0;0;0.75;0;0;0;0;0;0;1;0;0;0;0;0
+16;rotation_of_the_forefinger_counter_clock_wise;0.1;0.1;0.1;0.1;0;0;0;0;0;0;0;0;0.75;0;0;0;0;0;0;0;1;0;0;0;0
+17;rotation_of_the_two_fingers_clock_wise;0.1;0.1;0.1;0.1;0;0;0;0;0;0;0;0;0;0.75;0;0;0;0;0;0.75;0;0;0;0;0
+18;rotation_of_the_two_fingers_counter_clock_wise;0.1;0.1;0.1;0.1;0;0;0;0;0;0;0;0;0;0.75;0;0;0;0;0;0;0.75;0;0;0;0
+19;single_click_with_forefinger;0;0;0.25;0.25;0;0;0;0;1;0;0;0;0.75;0;0;0;0;0;0.1;0;0;0;0;0;0
+20;single_click_with_two_fingers;0;0;0.25;0.25;0;0;0;0;0.75;0;0;0;0;0.75;0;0;0;0;0.1;0;0;0;0;0;0
+21;thumb_to_the_left;0.75;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0.75;0
+22;thumb_to_the_right;0;0.75;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0.75;0

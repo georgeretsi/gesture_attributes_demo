@@ -1,0 +1,49 @@
+# General ROS ignore items
+runs/
+build/
+devel/
+logs/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.swp
+*~
+*.bak
+*.tmp
+*.temp
+*egg-info
+# Python virtual environments
+venv/
+*.venv
+env/
+*.env
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Compiled Python files
+__pycache__/
+
+# Package specific ignores
+# e.g., large data files, confidential information, etc.
+
+# Ignore ROS bag files
+*.bag
+*.bag.active
+
+# Ignore generated docs
+docs/_build/
+
+# Node.js
+node_modules/
+
+# Logs
+*.log
+*.sqlite
+
+# Others
+.DS_Store
+Thumbs.db

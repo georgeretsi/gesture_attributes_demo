@@ -1,0 +1,2 @@
+recursive-include gesture_recognition_pillar_core/models *.pt
+recursive-include gesture_recognition_pillar_core/attributes *.csv
